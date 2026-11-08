@@ -1,23 +1,24 @@
-# Hi, I'm Maedeh Torkian 
+# Hi, I'm Maedeh Torkian
 
 **Applied AI & Machine Learning Engineer**
 
-I build reliable AI systems for **sales intelligence, document understanding, speech analysis, and AI-assisted business workflows**.
+I build reliable AI systems for **business workflows, patient access, sales intelligence, document understanding, and speech analysis**.
 
-My work focuses on turning complex or unstructured information—such as customer interactions, sales calls, contracts, catalogues, and documents—into **structured, reviewable, and actionable outputs**.
+My work focuses on turning complex or unstructured information—such as customer interactions, sales calls, contracts, catalogues, and administrative intake—into **structured, reviewable, and actionable outputs**.
 
-Rather than treating the model call as the whole solution, I work on the engineering around it: ingestion, preprocessing, structured outputs, validation, uncertainty handling, persistence, APIs, testing, privacy, and human review.
+Rather than treating the model call as the whole solution, I work on the engineering around it: ingestion, preprocessing, structured outputs, validation, uncertainty handling, persistence, APIs, testing, privacy boundaries, and human review.
 
 ---
 
 ## What I Build
 
-I design applied AI systems that help businesses reduce repetitive manual work, identify useful signals in complex data, and make AI outputs easier to inspect and use in real workflows.
+I design applied AI systems that help teams reduce repetitive manual work, identify useful signals in complex data, and make AI outputs easier to inspect and use in real workflows.
 
 My current work focuses on:
 
 * AI agents and business automation
 * Lead qualification and sales intelligence
+* Patient access and administrative healthcare workflows
 * Speech and sales-call analysis
 * Document and PDF intelligence
 * Vision-language model pipelines
@@ -34,15 +35,15 @@ My current work focuses on:
 
 #### [Agents](https://github.com/Maee127/Agents)
 
-A collection of applied AI systems built around real business workflows.
+A collection of applied AI systems built around business workflows.
 
-**Sales Call Analysis Agent**
-Transforms recorded sales conversations into structured, speaker-aware, and evidence-grounded performance insights through audio processing, transcription, diarization, speaker-role assignment, and rubric-based evaluation.
+**Sales Call Analysis Agent**  
+Transforms recorded sales conversations into structured, speaker-aware, and evidence-grounded performance insights through audio processing, transcription, diarization, speaker-role assignment, and analysis.
 
-**Catalog Vision Extractor**
+**Catalog Vision Extractor**  
 Processes visually complex PDF catalogues using vision-capable models and converts product and pricing information into validated, normalized Excel data.
 
-**Contract Analysis Agent**
+**Contract Analysis Agent**  
 Analyzes contracts clause by clause and produces structured findings for obligations, risks, and supporting evidence through a local-first AI workflow.
 
 ---
@@ -64,22 +65,18 @@ The project includes:
 
 The goal is to help businesses distinguish meaningful sales opportunities from support, irrelevant, and uncertain interactions while preserving clear privacy and access boundaries.
 
+---
 
-#### Healthcare Workflow Projects — In Progress
+#### Healthcare Access Workflow Projects — Private Development
 
-I am extending my applied AI work into healthcare operations through a set of workflow-focused projects. The goal is to organize patient interactions and service journeys clearly, help teams notice unresolved issues and response delays, and support staff with structured AI assistance.
+I am developing a set of connected, workflow-focused projects for patient access and clinic operations. They explore how administrative intake, staff interactions, follow-up, and operational review can fit together while keeping human oversight and data boundaries explicit. These repositories are private and the projects are in development; descriptions below reflect their current scope.
 
-Current directions include:
+* **Patient Journey Monitor** — tracks patient communications and journeys, with SLA alerts and AI-assisted follow-up.
+* **AI Patient Intake & Referral Assistant** — a synthetic-data pilot for answering approved sample FAQs, collecting administrative intake information, and creating a shared staff handoff. Staff can review transcripts and handoffs. It does not make LLM calls; hosted access is identity-based, and the pilot is not for real patient information.
+* **Patient Access Intelligence** — a fictional-data, read-only analytics MVP that connects intake records, staff interactions, follow-up activity, and documented outcomes to surface evidence-backed operational signals and human-review priorities. It uses tenant-scoped synthetic records and deterministic classifications; it does not make clinical assessments, send messages, book appointments, or modify source systems. Real-data deployment remains blocked pending deployment-specific evidence and explicit approval.
+* **Integrated Access System** — an integrated patient-access platform under development, intended to bring intake, booking, journey monitoring, staff support, and leakage analysis together. The current release focuses on the technical foundation: a React/TypeScript frontend, FastAPI backend, PostgreSQL and migrations, a background worker, and health/readiness checks. Patient, staff, and manager workflows are planned; the current interface checks the backend connection.
 
-* **Patient Journey Monitor** — a case-centered workflow for tracking multiple patient journeys, issues, interaction events, ownership, response windows, and escalations. Its design treats each journey as a distinct case and supports concurrent work across staff members.
-* **AI Patient Intake Assistant** — an intake workflow in progress, focused on collecting information through a structured conversation, validating it, and preparing a clear summary for human review.
-* **Reusable healthcare workflow architecture** — a shared approach to normalizing interactions and operational events across communication channels, with advisor-facing AI support and human oversight.
-
-These projects are under active development. I will add public repository links and implementation details when they are ready to share.
-
-#### Two Additional Research Series — Private Repositories
-
-I am also developing **two new research series**, currently maintained in private repositories. I am recording their experiments and progression privately while the work develops; I will publish their names and links when they are ready for public release.
+These are administrative and operational workflow projects, not clinical decision-making systems. Their current testing scope is fictional or synthetic data.
 
 ---
 
@@ -101,10 +98,7 @@ The work covers:
 * evidential learning
 * model robustness and selective prediction
 
-The notebooks support the **Humble Model Series**, published through Medium and Towards AI.
-
-
-The public repository now includes the Essay #8 companion notebook and a refreshed reading path. Essay #8, **“Does the Model Know Where It Looks,”** examines attention entropy as a possible reliability signal and is marked in progress. The series documents experimental limitations and avoids treating attention maps as faithful explanations by default.
+The notebooks support the **Humble Model Series**, published through Medium and Towards AI. Recent repository updates include Essay #10 work, revised notebook material, and preparation for subsequent notebooks—beyond the Essay #8 companion notebook previously featured here.
 
 ---
 
@@ -137,21 +131,22 @@ A regression study focused on hyperparameter tuning and overfitting.
 Exploratory data analysis projects that use datasets to identify and communicate patterns.
 
 #### [Financial Dashboard](https://github.com/Maee127/Financial-Dashboard)
-A financial dashboard and analysis project.
+A financial dashboard and analysis project. This repository is archived.
 
-The [ML Training](https://github.com/Maee127/ML-Training) and [California House Price Predictor](https://github.com/Maee127/House_Price_Predictor) projects are described above. Together, these repositories show the progression from foundational analysis and modeling to integrated applied AI systems.
+The [ML Training](https://github.com/Maee127/ML-Training) and [California House Price Predictor](https://github.com/Maee127/House_Price_Predictor) projects are described above. Together, these repositories show my progression from data analysis and classical machine learning toward applied AI systems and operational workflows.
 
 ---
 
 ## 🛠️ Problems I Can Help Solve
 
-I am particularly interested in business problems where useful information exists but is difficult, repetitive, or expensive to process manually.
+I am particularly interested in problems where useful information exists but is difficult, repetitive, or expensive to process manually.
 
 Examples include:
 
 * turning complex PDFs and documents into structured data;
 * analyzing large volumes of recorded sales conversations;
 * identifying lead intent and prioritizing customer interactions;
+* organizing administrative patient intake and follow-up workflows;
 * separating sales opportunities from customer-care cases;
 * grounding AI decisions in business catalogues or knowledge bases;
 * designing RAG and rubric-based evaluation systems;
@@ -190,26 +185,26 @@ My goal is not simply to generate an AI response, but to make that response **us
 
 ## Technical Focus
 
-**Languages & Backend**
-Python · SQL · FastAPI · Pydantic
+**Languages & Backend**  
+Python · SQL · FastAPI · Pydantic · TypeScript · React
 
-**AI & Machine Learning**
+**AI & Machine Learning**  
 PyTorch · Transformers · Scikit-learn · NLP · RAG · AI Agents · Vision LLMs · Speech AI
 
-**Data & Persistence**
-PostgreSQL · pgvector · SQLAlchemy · Alembic · pandas · Excel · JSON
+**Data & Persistence**  
+PostgreSQL · SQLite · pgvector · SQLAlchemy · Alembic · pandas · Excel · JSON
 
-**Speech & Document Processing**
+**Speech & Document Processing**  
 faster-whisper · FFmpeg · FFprobe · PyMuPDF · PDF processing
 
-**Engineering**
+**Engineering**  
 pytest · Ruff · mypy · Docker · Git · GitHub Actions · API integration
 
 ---
 
 ## ✍️ Writing & Research
 
-I write the **Humble Model Series**, where I explore adversarial robustness, uncertainty, model awareness, and the limits of confidence in machine-learning systems.
+I write the **Humble Model Series**, exploring adversarial robustness, uncertainty, model awareness, and the limits of confidence in machine-learning systems.
 
 📝 [Medium — @maedehtorkian](https://medium.com/@maedehtorkian)
 
